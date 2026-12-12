@@ -1,5 +1,3 @@
-# Save as: .github/workflows/snake.yml  (inside your yassineachkhity/yassineachkhity profile repo)
-# Generates an amber contribution snake and pushes it to the "output" branch.
 
 name: Generate Contribution Snake
 
