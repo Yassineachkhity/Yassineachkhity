@@ -1,5 +1,4 @@
-
-name: Generate Contribution Snake
+name: Generate profile graphics
 
 on:
   schedule:
@@ -17,13 +16,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Build activity graph and trophies from public GitHub data
+        run: node .github/scripts/profile.mjs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=F5C518&color_dots=#ebedf0,#fff3b0,#ffe066,#f5c518,#b8860b
-            dist/github-snake-dark.svg?color_snake=F5C518&color_dots=#161b22,#4d3b00,#8f6f00,#d4a800,#f5c518
+            dist/github-snake.svg?color_snake=#6926C3&color_dots=#EFEBF6,#DFCBFF,#BD93F9,#9D69E4,#773BC9
+            dist/github-snake-dark.svg?color_snake=#E6D5FF&color_dots=#191725,#3C295D,#6841A6,#9564E6,#BD93F9
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
