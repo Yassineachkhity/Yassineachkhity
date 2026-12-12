@@ -124,9 +124,9 @@
 </h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yassineachkhity&amp;show_icons=true&amp;hide_border=true&amp;border_radius=12&amp;bg_color=191725&amp;title_color=BD93F9&amp;icon_color=BD93F9&amp;text_color=C9D1D9&amp;ring_color=BD93F9&amp;include_all_commits=true&amp;count_private=true&amp;rank_icon=github&amp;custom_title=GitHub%20Stats" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yassineachkhity&amp;show_icons=true&amp;hide_border=true&amp;border_radius=12&amp;bg_color=191725&amp;title_color=BD93F9&amp;icon_color=BD93F9&amp;text_color=DCD6ED&amp;ring_color=BD93F9&amp;count_private=true&amp;rank_icon=github&amp;custom_title=GitHub%20Stats" alt="GitHub stats" />
   &nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassineachkhity&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;border_radius=12&amp;bg_color=191725&amp;title_color=BD93F9&amp;text_color=C9D1D9" alt="Most used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassineachkhity&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;border_radius=12&amp;bg_color=191725&amp;title_color=BD93F9&amp;text_color=DCD6ED" alt="Most used languages" />
 </p>
 
 <p align="center">
