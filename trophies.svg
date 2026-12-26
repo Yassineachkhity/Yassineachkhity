@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172"
+  font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#DCD6ED" role="img">
+  <title>Repositories: 19 · Stars: 2 · Followers: 5 · Pull requests: 3 · Issues: 5 · Languages: 7</title>
+  
+  <defs>
+    <linearGradient id="cup" x2="1" y2=".5">
+      <stop stop-color="#E9DAFF"/><stop offset=".6" stop-color="#BD93F9"/><stop offset="1" stop-color="#9466DE"/>
+    </linearGradient>
+    <radialGradient id="card" cy=".25" r=".64">
+      <stop stop-color="#372653"/><stop offset="1" stop-color="#191725"/>
+    </radialGradient>
+  </defs>
+  <g text-anchor="middle">
+    <g transform="translate(75 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M5 19V5q0-2 2-2h12v18H7a2 2 0 0 1 0-4h12M9 7h6M9 11h4" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">19</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Repositories</text>
+    </g>
+    <g transform="translate(225 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M12 2l3 6.5 7 .9-5.1 5 .9 7-5.8-3.3-5.8 3.3.9-7L2 9.4l7-.9Z" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">2</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Stars</text>
+    </g>
+    <g transform="translate(375 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M16 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M5 7a4 4 0 1 0 8 0a4 4 0 1 0-8 0M19 6v6m-3-3h6" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">5</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Followers</text>
+    </g>
+    <g transform="translate(525 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M5 8v8M5 3a2.5 2.5 0 1 0 .01 0M5 16a2.5 2.5 0 1 0 .01 0M19 16a2.5 2.5 0 1 0 .01 0M19 16V9q0-4-4-4h-3m3-3-3 3 3 3" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">3</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Pull requests</text>
+    </g>
+    <g transform="translate(675 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M12 2a10 10 0 1 0 .01 0M12 10a2 2 0 1 0 .01 0" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">5</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Issues</text>
+    </g>
+    <g transform="translate(825 0)">
+      <rect x="-70" y="1" width="140" height="170" rx="14" fill="url(#card)" stroke="#3C3250"/>
+      <path d="M-24 33h-12q0 22 21 23M24 33h12q0 22-21 23M0 68v13M-13 85h26"
+        stroke="#B28AF2" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M-25 27H25V39Q25 65 0 71Q-25 65-25 39Z" fill="url(#cup)"/>
+      <path d="M-26 27H26" stroke="#E9DAFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" transform="translate(-12 34)" fill="none" stroke="#372454"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="125" font-size="29" font-weight="700" fill="#E9DAFF">7</text>
+      <text y="151" font-weight="600" fill="#BD93F9">Languages</text>
+    </g></g>
+</svg>
